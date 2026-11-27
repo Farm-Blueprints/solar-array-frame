@@ -1,14 +1,22 @@
+<p align="center"><img src="logo.png" width="160" alt="Farm Blueprints"></p>
+
 # Solar array frame – embedded posts, no welding
 
 Design files from the **Farm Blueprints** YouTube channel: a ground-mounted frame for
 **2 arrays × 7 solar panels (620 W, 2382 × 1134 × 30 mm)**, built from galvanised box section,
 with posts embedded in concrete strip footings and every joint bolted – **no welding anywhere**.
 
-| File | What it is |
-|---|---|
-| `SolarArrayFrame_Drawings.pdf` | 8 A4 drawing sheets: setting-out plan, elevations, sections, footing and post-foot details, bracket / beam joint / clamp details, bill of materials, general notes and concrete mix |
-| `SolarArrayFrame_Estimate.pdf` | Quantity estimate: materials and labour (worker-days), with blank price columns |
-| `SolarArrayFrame_Estimate.xlsx` | The same estimate as a spreadsheet – type your local prices into the yellow cells and the totals add up |
+## Choose your language
+
+| Language | Folder | Drawings | Estimate | Spreadsheet |
+|---|---|---|---|---|
+| English | [`en/`](en/) | [PDF](en/SolarArrayFrame_Drawings_EN.pdf) | [PDF](en/SolarArrayFrame_Estimate_EN.pdf) | [XLSX](en/SolarArrayFrame_Estimate_EN.xlsx) |
+| Tiếng Việt | [`vi/`](vi/) | [PDF](vi/SolarArrayFrame_Drawings_VI.pdf) | [PDF](vi/SolarArrayFrame_Estimate_VI.pdf) | [XLSX](vi/SolarArrayFrame_Estimate_VI.xlsx) |
+| Español | [`es/`](es/) | [PDF](es/SolarArrayFrame_Drawings_ES.pdf) | [PDF](es/SolarArrayFrame_Estimate_ES.pdf) | [XLSX](es/SolarArrayFrame_Estimate_ES.xlsx) |
+| Português | [`pt/`](pt/) | [PDF](pt/SolarArrayFrame_Drawings_PT.pdf) | [PDF](pt/SolarArrayFrame_Estimate_PT.pdf) | [XLSX](pt/SolarArrayFrame_Estimate_PT.xlsx) |
+
+Each folder has the same set: 8 A4 drawing sheets, a 2-sheet quantity estimate (blank price columns)
+and the same estimate as a spreadsheet – type your local prices into the yellow cells and the totals add up.
 
 ## Key figures
 
