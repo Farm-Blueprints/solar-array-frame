@@ -3,6 +3,12 @@
 Bộ hồ sơ từ kênh YouTube **Farm Blueprints**: khung giàn đặt đất cho **2 giàn × 7 tấm pin (620 W, 2382 × 1134 × 30 mm)**,
 làm bằng thép hộp mạ kẽm, cọc chôn thẳng vào móng băng bê tông, mọi mối nối bắt bu lông – **không có mối hàn nào**.
 
+## Xem video
+
+[![Video](../video.jpg)](https://youtu.be/-sIL6Nc5Jbo)
+
+Video hướng dẫn thi công từng bước trên mô hình 3D: **https://youtu.be/-sIL6Nc5Jbo**
+
 | File | Nội dung |
 |---|---|
 | `SolarArrayFrame_Drawings_VI.pdf` | 8 tờ bản vẽ A4: mặt bằng định vị, mặt đứng, mặt cắt, chi tiết móng và chân cọc, bát U / nối dầm / kẹp tấm, bảng vật tư, ghi chú kỹ thuật và cấp phối bê tông |

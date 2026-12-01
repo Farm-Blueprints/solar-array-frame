@@ -3,6 +3,12 @@
 Arquivos do canal do YouTube **Farm Blueprints**: uma estrutura de solo para **2 fileiras × 7 painéis solares (620 W, 2382 × 1134 × 30 mm)**,
 de tubo retangular galvanizado, com postes chumbados em sapatas corridas de concreto e todas as ligações parafusadas – **sem nenhuma solda**.
 
+## Assista ao vídeo
+
+[![Video](../video.jpg)](https://youtu.be/-sIL6Nc5Jbo)
+
+Vídeo com a construção passo a passo em 3D: **https://youtu.be/-sIL6Nc5Jbo**
+
 | Arquivo | Conteúdo |
 |---|---|
 | `SolarArrayFrame_Drawings_PT.pdf` | 8 pranchas A4: locação, elevações, cortes, detalhes da sapata e do pé do poste, suporte em U / emenda da viga / grampos, lista de materiais, notas técnicas e traço do concreto |

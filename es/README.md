@@ -3,6 +3,12 @@
 Archivos del canal de YouTube **Farm Blueprints**: una estructura de piso para **2 filas × 7 paneles solares (620 W, 2382 × 1134 × 30 mm)**,
 de tubo rectangular galvanizado, con postes empotrados en zapatas corridas de concreto y todas las uniones atornilladas – **sin una sola soldadura**.
 
+## Vean el video
+
+[![Video](../video.jpg)](https://youtu.be/-sIL6Nc5Jbo)
+
+Video con la construcción paso a paso en 3D: **https://youtu.be/-sIL6Nc5Jbo**
+
 | Archivo | Contenido |
 |---|---|
 | `SolarArrayFrame_Drawings_ES.pdf` | 8 planos A4: replanteo, alzados, cortes, detalles de zapata y base de poste, soporte en U / empalme de viga / grapas, lista de materiales, notas técnicas y dosificación del concreto |

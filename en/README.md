@@ -1,5 +1,11 @@
 # Solar array frame – English
 
+## Watch the video
+
+[![Video](../video.jpg)](https://youtu.be/-sIL6Nc5Jbo)
+
+Step-by-step 3D build guide: **https://youtu.be/-sIL6Nc5Jbo**
+
 | File | What it is |
 |---|---|
 | `SolarArrayFrame_Drawings_EN.pdf` | 8 A4 drawing sheets: setting-out plan, elevations, sections, footing and post-foot details, bracket / beam joint / clamp details, bill of materials, general notes and concrete mix |

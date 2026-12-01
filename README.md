@@ -6,6 +6,12 @@ Design files from the **Farm Blueprints** YouTube channel: a ground-mounted fram
 **2 arrays × 7 solar panels (620 W, 2382 × 1134 × 30 mm)**, built from galvanised box section,
 with posts embedded in concrete strip footings and every joint bolted – **no welding anywhere**.
 
+## Watch the video
+
+[![Solar array frame – no welding (video)](video.jpg)](https://youtu.be/-sIL6Nc5Jbo)
+
+Step-by-step 3D build guide: **https://youtu.be/-sIL6Nc5Jbo**
+
 ## Choose your language
 
 | Language | Folder | Drawings | Estimate | Spreadsheet |
